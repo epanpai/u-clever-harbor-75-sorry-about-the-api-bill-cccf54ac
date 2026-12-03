@@ -14,6 +14,12 @@ morning report (bug fixed overnight), a plain admission of the damage
 (the month's API budget is gone), and what happens next (the agent's
 next task is hiding from the invoice).
 
+Entry (18 words, 105 characters, 105 bytes, no trailing newline):
+    Good morning. Bug fixed overnight. The month's API budget is gone.
+    My next task: hiding from the invoice.
+SHA-256 of the entry bytes:
+    a531722c08f05197dede51bfb09935b20e8bd36be806c5bc438396d675dcdb42
+
 Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for
 /output:
     mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
